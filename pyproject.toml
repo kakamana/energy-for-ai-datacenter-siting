@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dc-siting"
+version = "0.1.0"
+description = "Energy-for-AI Data-Center Siting Optimizer - MILP over global candidate sites"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn>=1.4",
+  "scipy",
+  "pulp>=2.8",
+  "matplotlib",
+  "seaborn",
+  "joblib",
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+  "ruff",
+  "jupyterlab",
+  "nbformat",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

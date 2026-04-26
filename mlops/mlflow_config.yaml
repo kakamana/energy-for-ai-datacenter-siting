@@ -1,0 +1,7 @@
+experiment_name: "energy_for_ai_datacenter_siting"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "18_societal_planetary"
+  project_id: "127"
